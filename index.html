@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Car Rentals</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Nav bar -->
+    <nav>
+        <div class="nav-logo">
+            <img src="image/logo.png" alt="">
+        </div>
+        <div class="nav-menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Cars</a>
+            <a href="#">Service</a>
+            <a href="#">Team</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+            <a href="#">Pages ▼</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="left-text">
+            <small>THE ROYAL ESSENCE OF JOURNEY</small>
+            <h1>RELAXED JOURNEY EVER</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <button class="btn-rent">RENT CAR NOW</button>
+        </div>
+        <form class="right-form" action="#" method="post">
+            <h3>Book Your Car Today!</h3>
+            <select required class="car">
+                <option value="" disabled selected>Select Your Car</option>
+                <option value="sedan">BMW</option>
+                <option value="suv">Farrari</option>
+                <option value="convertible">Toyota</option>
+            </select>
+            <div class="form-row">
+                <select required>
+                    <option value="" disabled selected>Pickup</option>
+                    <option value="location1">Location 1</option>
+                    <option value="location2">Location 2</option>
+                </select>
+                <input type="text" class="date-input" placeholder="Date & time" readonly onfocus="(this.type='datetime-local')" />
+            </div>
+            <div class="form-row">
+                <select required>
+                    <option value="" disabled selected>Drop off</option>
+                    <option value="location1">Location 1</option>
+                    <option value="location2">Location 2</option>
+                </select>
+                <input type="text" class="date-input" placeholder="Date & time" readonly onfocus="(this.type='datetime-local')" />
+            </div>
+            <input type="text" placeholder="Your name" required />
+            <input type="email" placeholder="Email address" required />
+            <input type="tel" placeholder="Phone number" required />
+            <button type="submit" class="btn-confirm">CONFIRM CAR BOOKING</button>
+        </form>
+    </div>
+
+    <!-- Service bar -->
+    <div class="servicebar">
+        <h2>What Services we offer to our clients</h2>
+        <p class="subtitle">Who are in extremely love with eco friendly system.</p>
+        <div class="services-container">
+            <div class="card">
+                <h3 class="card-title"> 
+                    <span class="icon">
+                        <i class="fa-regular fa-user"></i>
+                    </span>
+                Expert Technicians</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+            <div class="card">
+                <h3 class="card-title">
+                    <span class="icon">
+                        <i class="fa-regular fa-newspaper"></i>
+                    </span>
+                Professional Service</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+            <div class="card">
+                <h3 class="card-title">
+                    <span class="icon">
+                       <i class="fa-solid fa-phone"></i>
+                    </span>
+                Great Support</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+            <div class="card">
+                <h3 class="card-title">
+                    <span class="icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </span>
+                Technical Skills</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+            <div class="card">
+                <h3 class="card-title">
+                    <span class="icon">
+                        <i class="fa-regular fa-gem"></i>
+                    </span>
+                Highly Recommended</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+            <div class="card">
+                <h3 class="card-title">
+                    <span class="icon">
+                        <i class="fa-regular fa-comment"></i>
+                    </span>
+                Positive Reviews</h3>
+                <p class="card-text">Usage of the Internet is becoming more common due to rapid advancement of technology and power.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero section -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="image/about-img.jpg" alt="Black Audi Car">
+        </div>
+        <div class="hero-content">
+            <h1>Globally Connected <br> by Large Network</h1>
+            <h4>We are here to listen from you deliver excellence</h4>
+            <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.
+            </p>
+            <a href="#" class="btn">Get Details</a>
+        </div>
+   </section>
+
+    <section class="car-section">
+        <div class="section-title">
+            <h2>Choose your Desired Car Model</h2>
+            <p>Who are in extremely love with eco friendly system.</p>
+        </div>
+        <div class="car-container">
+            <div class="car-info">
+                <h3>Audi 3000 msi</h3>
+                <div class="price">
+                    <span class="amount">$149</span><span class="per-day">/day</span>
+                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <ul class="specs">
+                    <li>Capacity : 04 Person</li>
+                    <li>Doors : 04</li>
+                    <li>Air Condition : Dual Zone</li>
+                    <li>Transmission : Automatic</li>
+                </ul>
+                <a href="#" class="btn">Book This Car Now</a>
+            </div>
+           <div class="car-image">
+                <img src="image/car.jpg" alt="Audi Blue Car">
+            </div>
+        </div>
+    </section>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stats Section</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- status -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h2>2536</h2>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item">
+                <h2>6784</h2>
+                <p>Really Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <h2>1059</h2>
+                <p>Total Tasks Completed</p>
+            </div>
+            <div class="stat-item">
+                <h2>2239</h2>
+                <p>Cups of Coffee Taken</p>
+            </div>
+            <div class="stat-item">
+                <h2>435</h2>
+                <p>In House Professionals</p>
+            </div>
+        </div>
+    </section>
+
+    <!--  -->
+    <section class="features-section">
+        <h2>Some Features that Made us Unique</h2>
+        <p>Who are in extremely love with eco friendly system.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Cody Hines</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+            <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+            <div class="feature-card">
+                <h3>Chad Herrera</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+            <div class="feature-card">
+                <h3>Andre Gonzalez</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+            <div class="feature-card">
+                <h3>Jon Banks</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+            <div class="feature-card">
+                <h3>Landon Houston</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+            <div class="feature-card">
+                <h3>Nelle Wade</h3>
+                <p>Accessories Here you can find the best computer accessory for your laptop, monitor, printer, scanner, speaker.</p>
+                <div class="stars">★ ★ ★ <span>★</span> <span>★</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog section -->
+    <section class="blog-section">
+        <h2>Latest From Our Blog</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="image/b1.jpg" alt="Blog Image">
+                <div class="date-tag">10 Jan 2018</div>
+                <div class="blog-content">
+                    <h3>Addiction When Gambling Becomes A Problem</h3>
+                    <p>Inappropriate behavior ipsum dolor sit amet, consectetur.</p>
+                </div>
+                <div class="blog-footer">
+                    <div><i class="far fa-heart"></i>15 Likes</div>
+                    <div><i class="far fa-comment"></i>02 Comments</div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="image/b2.jpg" alt="Blog Image">
+                <div class="date-tag">10 Jan 2018</div>
+                <div class="blog-content">
+                    <h3>Addiction When Gambling Becomes A Problem</h3>
+                    <p>Inappropriate behavior ipsum dolor sit amet, consectetur.</p>
+                </div>
+                <div class="blog-footer">
+                    <div><i class="far fa-heart"></i>15 Likes</div>
+                    <div><i class="far fa-comment"></i>02 Comments</div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="image/b3.jpg" alt="Blog Image">
+                <div class="date-tag">10 Jan 2018</div>
+                <div class="blog-content">
+                    <h3>Addiction When Gambling Becomes A Problem</h3>
+                    <p>Inappropriate behavior ipsum dolor sit amet, consectetur.</p>
+                </div>
+                <div class="blog-footer">
+                    <div><i class="far fa-heart"></i>15 Likes</div>
+                    <div><i class="far fa-comment"></i>02 Comments</div>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="image/b4.jpg" alt="Blog Image">
+                <div class="date-tag">10 Jan 2018</div>
+                <div class="blog-content">
+                    <h3>Addiction When Gambling Becomes A Problem</h3>
+                    <p>Inappropriate behavior ipsum dolor sit amet, consectetur.</p>
+                </div>
+                <div class="blog-footer">
+                    <div><i class="far fa-heart"></i>15 Likes</div>
+                    <div><i class="far fa-comment"></i>02 Comments</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>Quick links</h4>
+                <ul>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Brand Assets</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Features</h4>
+                <ul>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Brand Assets</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Brand Assets</a></li>
+                    <li><a href="#">Investor Relations</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <p>Let us be social</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <p>Stay update with our latest</p>
+                <div class="newsletter">
+                    <form action="#">
+                        <input type="email" placeholder="Enter Email" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright ©2025 All rights reserved | This template is made with <i class="fas fa-heart" style="color:#f0a500;"></i> by <a href="#">Colorlib</a></p>
+        </div>
+    </footer>
+</body>
+</html>
